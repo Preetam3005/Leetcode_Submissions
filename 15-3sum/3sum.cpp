@@ -6,7 +6,7 @@ public:
         sort(nums.begin() , nums.end()) ;
         // vector<vector<int>> solution  ; 
         set<vector<int>> uniqueSolutions ; 
-        for(int i = 0 ; i < nums.size() ; i++){
+        for(int i = 0 ; i < nums.size()-2 ; i++){
             ptr1 = i + 1  ;
             ptr2 = nums.size() - 1 ; 
             int currentElement =  nums[i] ; 
