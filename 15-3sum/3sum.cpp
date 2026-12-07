@@ -11,13 +11,14 @@ public:
             ptr2 = nums.size() - 1 ; 
             int currentElement =  nums[i] ; 
             while(ptr1 < ptr2){
-                if(nums[ptr1] + nums[ptr2] + (currentElement) == 0){
+                int sum = nums[ptr1] + nums[ptr2] + (currentElement) ; 
+                if(sum == 0){
                     // solution.push_back({currentElement , nums[ptr1] , nums[ptr2]}) ; 
                     uniqueSolutions.insert({currentElement , nums[ptr1] , nums[ptr2]}) ; 
                     ptr1++  ; 
                     ptr2-- ; 
                 } 
-                else if(nums[ptr1] + nums[ptr2] + (currentElement) > 0) {
+                else if(sum > 0) {
                     ptr2-- ; 
                 }else{
                     ptr1++ ; 
