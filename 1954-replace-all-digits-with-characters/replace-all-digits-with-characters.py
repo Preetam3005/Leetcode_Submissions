@@ -6,11 +6,11 @@ class Solution(object):
         :type s: str
         :rtype: str
         """
-        res = ""
+        res = []
         for i in range(len(s)):
             if i%2 == 0:
-                res+=s[i]
+                res.append(s[i])
             elif i%2 != 0 :
-                res+=self.shift(s[i-1] , int(s[i]))
-        return res
+                res.append(self.shift(s[i-1] , int(s[i])))
+        return "".join(res)
         
